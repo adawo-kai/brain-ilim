@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Brain Ilim</title>
+<meta name="description" content="Живой 3D-мозг из настоящих чатов с ИИ: ChatGPT, DeepSeek, Claude и Claude Code. Каждая точка это одна запись.">
+<meta name="theme-color" content="#070808">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='%23ff9e2c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="labels" data-ui aria-hidden="true"></div>
+<div id="tip" data-ui role="status" hidden></div>
+<header class="top">
+  <a class="mark" href="#cortex">BRAIN ILIM</a>
+  <a class="go" href="#hnsw" data-ask>Спросить</a>
+</header>
+<nav class="dots" aria-label="Формы мозга">
+  <a href="#cortex" aria-label="Кора"></a><a href="#hnsw" aria-label="HNSW"></a><a href="#hilbert" aria-label="Кривая Гильберта"></a><a href="#terrain" aria-label="Рельеф"></a><a href="#flame" aria-label="Флеймграф"></a><a href="#attention" aria-label="Attention"></a><a href="#chord" aria-label="Chord"></a><a href="#close" aria-label="Brain Ilim"></a>
+</nav>
+<main id="main">
+<section id="cortex" data-form="0" class="hero on"><div class="stick">
+  <div class="copy"><h1>Мозг из моих чатов</h1></div>
+  <div class="ctl"><p class="read" id="areasR" aria-live="polite"></p><div class="bar" id="areas" role="group" aria-label="Области мозга"></div></div>
+</div></section>
+<section id="hnsw" data-form="1"><div class="stick">
+  <div class="copy"><h2>HNSW</h2></div>
+  <div class="ctl"><p class="read" id="found" aria-live="polite"></p>
+    <form id="ask" role="search"><input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" value="Java" aria-label="О чём я спрашивал?"><button class="btn" type="submit">Найти</button></form></div>
+</div></section>
+<section id="hilbert" data-form="2"><div class="stick">
+  <div class="copy"><h2>Гильберт</h2></div>
+  <div class="ctl"><p class="read" id="date"></p><div class="months" id="months" aria-hidden="true"></div>
+    <div class="row"><button class="btn" id="play" type="button" aria-label="Показать, как рос"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path d="M0 0l16 9-16 9z" fill="currentColor"/></svg></button><input id="grow" type="range" min="0" max="1000" value="1000" aria-label="Момент времени"></div></div>
+</div></section>
+<section id="terrain" data-form="5"><div class="stick">
+  <div class="copy"><h2>Рельеф</h2></div>
+  <div class="ctl"><p class="read">30 дней × 24 часа</p></div>
+</div></section>
+<section id="flame" data-form="3"><div class="stick">
+  <div class="copy"><h2>Флеймграф</h2></div>
+  <div class="ctl"><p class="read" id="projectsR"></p><div class="bar" id="projects" role="group" aria-label="Проекты"></div></div>
+</div></section>
+<section id="attention" data-form="6"><div class="stick">
+  <div class="copy"><h2>Attention</h2></div>
+  <div class="ctl"><p class="read">Похожее тянется к похожему</p></div>
+</div></section>
+<section id="chord" data-form="4"><div class="stick">
+  <div class="copy"><h2>Chord</h2></div>
+  <div class="ctl"><p class="read" id="topicsR"></p><div class="bar" id="topics" role="group" aria-label="Чему я учился"></div></div>
+</div></section>
+<section id="close" data-form="7" class="end"><div class="stick">
+  <h2 class="name">Brain Ilim</h2>
+  <a class="go again" href="#cortex">Лететь снова</a>
+</div></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>

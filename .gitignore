@@ -1,0 +1,7 @@
+node_modules/
+dist/
+# личное: сбор данных из журналов, заметки, старые версии
+tools/make-data.py
+NOTES.local.md
+v1/
+v2/
