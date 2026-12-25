@@ -4,7 +4,7 @@
 
 **Мозг из моих чатов с ИИ. Листаешь, и камера влетает внутрь.**
 
-<!-- ССЫЛКА -->
+[**Открыть adawo-kai.github.io/brain-ilim**](https://adawo-kai.github.io/brain-ilim/)
 
 three.js · свои шейдеры · настоящие данные
 
